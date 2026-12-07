@@ -14,10 +14,10 @@ function App() {
         <div className="intro">
             <h1>Keven Qiu</h1>
             <p>
-                I am a first year CS MSc student in the Algorithmics group at the University of Alberta, where I am cosupervised by <a href="https://webdocs.cs.ualberta.ca/~mreza/">Mohammad R. Salavatipour</a> and <a href="https://friggstad.github.io/">Zachary Friggstad</a>. Previously, I was an undergraduate at the University of Waterloo, double majoring in Computer Science and Combinatorics & Optimization. I was fortunate enough to be supervised by <a href="https://www.math.uwaterloo.ca/~jcheriya/">Joseph Cheriyan</a> during my time there.
+                I am a second year CS MSc student in the Algorithms group at the University of Alberta, where I am cosupervised by <a href="https://webdocs.cs.ualberta.ca/~mreza/">Mohammad R. Salavatipour</a> and <a href="https://friggstad.github.io/">Zachary Friggstad</a>. Previously, I was an undergraduate at the University of Waterloo, double majoring in Computer Science and Combinatorics & Optimization. I was fortunate enough to be supervised by <a href="https://www.math.uwaterloo.ca/~jcheriya/">Joseph Cheriyan</a> during my time there.
                 <br />
                 <br />
-                My research involves the design and analysis of approximation algorithms for NP-hard combinatorial problems.
+                My research involves the design and analysis of approximation algorithms for various combinatorial problems, such as network design, vehicle routing, and clustering. I am currently working on pickup and delivery routing problems.
                 <br />
                 <br />
                 Email: [first] [dot] [last] [at] ualberta [dot] ca
